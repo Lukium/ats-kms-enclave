@@ -1,9 +1,9 @@
 {
   "status": "verified",
-  "timestamp": "2027-01-01T22:52:19Z",
+  "timestamp": "2027-01-02T09:57:55Z",
   "hash": "f3442c7b4f988ff59de8a9b6c44f4c959888addd6656924e9359b18a87054e98",
   "shortHash": "f3442c7b",
-  "verifiedTime": "Jan 1, 22:52 UTC",
-  "runUrl": "https://github.com/Lukium/ats-kms-enclave/actions/runs/53212122916",
-  "generatedAt": "2027-01-01T22:52:19.847Z"
+  "verifiedTime": "Jan 2, 09:57 UTC",
+  "runUrl": "https://github.com/Lukium/ats-kms-enclave/actions/runs/53281448033",
+  "generatedAt": "2027-01-02T09:57:56.205Z"
 }
